@@ -1,0 +1,16 @@
+{
+  "name": "wa-web",
+  "version": "1.0.0",
+  "description": "Connect to whatsapp web without official api",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+    "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "pino": "^8.15.0"
+  }
+}
